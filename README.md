@@ -209,7 +209,7 @@ MIT License - Feel free to use and modify
 ---
 
 ##  Contributors
-
+Mahashreyaa Pathak -Architecture+ ML Engg.
 [Himani Agarwal (@himaniag10)] - Developer
 
 ---

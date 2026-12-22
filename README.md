@@ -1,6 +1,6 @@
 # SpeakShell-Voice-Based Operating System
 
-Control your computer using voice commands. Offline, secure, and natural language powered.
+Offline, privacy-first voice assistant that controls a Windows PC through natural speech: no cloud, no audio leaves the machine.
 
 ---
 
@@ -32,7 +32,7 @@ python main.py
 
 ##  Features
 
-- **40+ Voice Commands** - File management, app control, system monitoring
+- **23 Working Voice Intents** - ~100 phrase variations covering file management, app control and system monitoring
 - **Offline Recognition** - Privacy-focused using Vosk
 - **Natural Language** - "create file named test" or "make a file test"
 - **Real-time Feedback** - Visual GUI + audio confirmation
